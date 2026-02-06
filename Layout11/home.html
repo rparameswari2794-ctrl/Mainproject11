@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="css/css.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-light navbar-light">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand"><span class="icon-wrap">
+                    <div class="icon1"></div>
+                    <div class="icon2"></div>
+                </span>
+                <p class="brand-pa">G-E-P<span class="brand-pa1">ORTAL</span></p>
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a> </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a> </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a> </li>
+                    <button type="button" class="login-btn" onclick="openLogin()">Login</button>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12 mb-2">
+                <div class="home-card">
+                    <h3>Ration Card Services Portal</h3>
+                    <p>Apply,track and manage your ration card online.</p>
+                    <div class="div-btn">
+                        <button type="button" class="apply-btn" onclick="openReg()">Apply for New Ration Card</button>
+                        <button type="button" class="check-btn" onclick="openProcess2()">Check Application
+                            Status</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 mt-4">
+                <div class="home-card1">
+                    <h4>Eligibility and Required Documents</h4>
+                    <p>To be eligible for a ration card, applicants must be residents of the state and not possess any
+                        existing ration card. Required documents typically include proof of residence (e.g., Aadhaar
+                        card, voter ID), proof of identity (e.g., PAN card, passport), and a recent passport-sized
+                        photograph. Specific requirements may vary, so please refer to the detailed guidelines for your
+                        region.</p>
+                </div>
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 mt-4">
+                <div class="home-card2">
+                    <h4>Contact Us</h4>
+                    <p>For any queries or assistance, please contact our helpline at 1800-123-4567 or email us at
+                        support@rationcard.gov.in</p>
+                </div>
+            </div>
+            <button class="home-btn" onclick="openReg()">Apply for New Ration Card</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container-fluid p-0">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="footer1">
+                        <p>Terms of Service</p>
+                        <p>Privacy Policy</p>
+                        <p>Accessibility</p>
+                    </div>
+                    <div class="footer2">
+                        <p>&copy; 2024 Ration Card Services. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>

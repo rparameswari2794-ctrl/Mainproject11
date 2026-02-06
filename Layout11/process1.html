@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet" href="css/css.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-light navbar-light">
+        <div class="container-fluid">
+            <a href="#" class="navbar-brand"><span class="icon-wrap">
+                    <div class="icon1"></div>
+                    <div class="icon2"></div>
+                </span>
+                <p class="brand-pa">G-E-P<span class="brand-pa1">ORTAL</span></p>
+            </a>
+            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="home.html">Home</a> </li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a> </li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a> </li>
+                    <button type="button" class="login-btn" onclick="openLogin()">Login</button>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <div class="progress-card">
+                    <div class="step">1</div>
+                    <span></span>
+                    <div class="step">2</div>
+                    <span></span>
+                    <div class="step">3</div>
+                    <span></span>
+                    <div class="step">4</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 col-md-12 col-sm-12">
+                <h4 class="pro-h">Applicant Details</h4>
+                <div class="process-card">
+                    <label>Name</label>
+                    <input type="text" id="name" placeholder="Enter Your Full Name">
+                    <label>Gender</label>
+                    <select id="gender" name="gender"><option value="">Select</option><option value="male"> Male</option><option value="female"> Female</option> </select>
+                    <label>Date of Birth</label>
+                    <input type="text" id="date" placeholder="DD/MM/YYYY">
+                    <label>Aadhaar Number</label>
+                    <input type="text" id="a_number" placeholder="Enter 12-digit Aadhaar Number">
+                    <label>Mobile</label>
+                    <input type="tel" id="mobile" placeholder="Enter 10-digit Mobile Number">
+                    <button type="button" class="next-btn" onclick="nextPro()">Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <footer>
+        <div class="container-fluid p-0">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12">
+                    <div class="footer1">
+                        <p>Terms of Service</p>
+                        <p>Privacy Policy</p>
+                        <p>Accessibility</p>
+                    </div>
+                    <div class="footer2">
+                        <p>&copy; 2024 Ration Card Services. All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
