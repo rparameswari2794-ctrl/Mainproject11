@@ -1,4 +1,4 @@
-body{
+    body{
     font-family: 'Inter', sans-serif;
     background-color: #e8edf2;
     margin: 0 auto;
@@ -195,5 +195,6 @@ footer{background-color: #373c7d;font-size: 14px;color: white;padding: 30px;widt
 .spa-one{color:rgb(4, 129, 163);font-size: 12px;font-weight: 500;}
 
 
-@media(max-width:730px){.process-cardbtn2{flex-direction: column;gap:30px}.reg-card form{width:100%;}.login-card form{width:100%}.forgot-pa{margin-left: 50% !important;}}
+@media(max-width:730px){.process-cardbtn2{flex-direction: column;gap:30px}.reg-card form{width:100%;}.login-card form{width:100%}.forgot-pa{margin-left: 50% !important;}.family-card table{width:80%;margin-left: 0;}.process-card3{width:80%;}.process-cardbtn{flex-direction: column;}.profile-card1{height: auto;flex-direction: column;}.track-card{width: 100%;}.track-card1{width:100%;}}
+
 
