@@ -32,7 +32,7 @@ function openPre2() { openPage("process3.html"); }
 function openNext1() { openPage("process4.html"); }
 function goBack() { openPage("process4.html"); }
 function openHome() { openPage("home.html"); }
-function openViewTrack() { openPage("track1.html"); }
+function openViewTrack() { openPage("track.html"); }
 function openProcess() { openPage("process1.html"); }
 function openProcess1() { openPage("process4.html"); }
 function openProcess2() { openPage("track1.html"); }
@@ -403,4 +403,5 @@ console.log(localStorage.setItem("addressDetails"))
 console.log(localStorage.setItem("familyMembers"))
 
 console.log(localStorage.setItem("uploadedDocs"))
+
 
